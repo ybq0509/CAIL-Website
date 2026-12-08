@@ -15,7 +15,7 @@
       if (entry.publicationDateNeedsReview) meta.append(text('span', '日期待核对', 'tag review'));
       title.append(meta); row.append(title, text('td', entry.section === 'news' ? '新闻' : '活动'));
       const date = text('td', entry.publishedAt || '待填写', 'date-cell');
-      if (entry.eventDate) date.append(text('small', '活动 ' + entry.eventDate));
+      if (entry.eventDate) date.append(text('small', '活动 ' + [entry.eventDate, entry.eventDateEnd].filter(Boolean).join(' – ')));
       row.append(date, text('td', entry.visibility === 'archived' ? '已归档' : '已发布'));
       const actions = document.createElement('td'); const links = text('div', '', 'actions');
       const edit = text('a', '编辑'); edit.href = 'editor.html#/collections/news/entries/' + entry.slug; edit.dataset.editor = 'entry';

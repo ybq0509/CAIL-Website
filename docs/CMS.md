@@ -101,7 +101,7 @@ npm run dev:cms
 | 字段 | 意义 |
 | --- | --- |
 | `publishedAt` | 新闻发布日期，按香港日期校验；不支持未来发布日期或定时发布 |
-| `eventDate` | 活动发生日期，可以在未来，不代替新闻发布日期 |
+| `eventDate` / `eventDateEnd` | 活动开始／结束日期，可以在未来，不代替新闻发布日期；单日活动只填开始日期 |
 | `publicationDateNeedsReview` / `legacyDate` | 历史日期待核对标记及原日期；负责人核实后再关闭标记 |
 | `featured` | 是否允许首页推荐 |
 | `priority` | 0–100，越高越靠前，同级按发布日期倒序 |
