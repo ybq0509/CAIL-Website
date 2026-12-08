@@ -8,7 +8,7 @@
 
 本机使用：安装 Node.js 22 后运行 `npm ci`，再运行 `npm run dev:cms`，打开 http://localhost:8767/admin/。本机编辑直接保存本地内容，不会自动提交或推送 Git。详细说明见 [docs/CMS.md](docs/CMS.md)。
 
-运行 `npm run check` 检查并生成 `_site/`。仅将 `_site/` 发布到静态网站服务器。GitHub Pages 使用 `.github/workflows/pages.yml`；首次上线需把仓库 Pages 的发布源设为 GitHub Actions，保留自定义域名。
+运行 `npm run check` 检查并生成 `_site/`。仅将 `_site/` 发布到静态网站服务器。GitHub Pages 使用 `.github/workflows/pages.yml`；仓库 Pages 的发布源必须设为 GitHub Actions，并保留自定义域名。不要选择“Deploy from a branch”，因为网站首页和 CMS 新闻页由构建步骤生成到 `_site/`。
 
 ## 包内结构
 
